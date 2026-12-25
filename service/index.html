@@ -95,9 +95,25 @@
     <!-- Flaticon UIcons -->
     <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/uicons-bold-rounded/css/uicons-bold-rounded.css'>
     <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css'>
-    <script type="module" crossorigin src="/assets/index-Cv96sM4Z.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-Db7suCsT.css">
-  </head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-R59Y5MM1YR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-R59Y5MM1YR');
+    document.addEventListener('click', function(e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var h = a.getAttribute('href') || '';
+      if (h.indexOf('wa.me/') !== -1 || h.indexOf('api.whatsapp.com') !== -1)
+        gtag('event', 'whatsapp_click', {event_category: 'lead', transport_type: 'beacon'});
+      else if (h.indexOf('tel:') === 0)
+        gtag('event', 'phone_call_click', {event_category: 'lead', transport_type: 'beacon'});
+    });
+  </script>
+  <script type="module" crossorigin src="/assets/index-Cv96sM4Z.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Db7suCsT.css">
+</head>
   <body>
     <div id="root"></div>
   <nav aria-label="Local laundry service pages" style="background:#0b1727;color:#cbd5e1;padding:14px 20px;font:13px/1.7 system-ui,Arial,sans-serif;text-align:center;">
